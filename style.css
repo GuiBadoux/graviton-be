@@ -922,3 +922,99 @@ a:focus-visible {
 
 .catalog .card { padding: 24px; }
 .catalog .card-icon { margin-bottom: 14px; }
+
+/* Five-language header */
+@media (min-width: 961px) and (max-width: 1120px) {
+  .header-inner {
+    gap: 14px;
+  }
+
+  .main-nav {
+    gap: 16px;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .lang-btn {
+    padding-left: 7px;
+    padding-right: 7px;
+  }
+}
+
+@media (max-width: 960px) {
+  .header-inner {
+    padding-top: 10px;
+    padding-bottom: 0;
+    row-gap: 8px;
+  }
+}
+
+@media (max-width: 420px) {
+  .header-inner {
+    column-gap: 8px;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero .eyebrow {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .header-inner .brand {
+    gap: 6px;
+    font-size: 1rem;
+  }
+
+  .header-inner .brand-logo {
+    width: 34px;
+  }
+
+  .lang-btn {
+    font-size: 0.72rem;
+    letter-spacing: 0.02em;
+    padding: 5px 6px;
+  }
+}
+
+@media (max-width: 340px) {
+  .header-inner {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .lang-switcher {
+    padding: 2px;
+  }
+
+  .lang-btn {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .hero .eyebrow {
+    font-size: 0.62rem;
+    letter-spacing: 0.03em;
+    padding: 6px 12px;
+    border-radius: 16px;
+  }
+
+  .hero-langs {
+    gap: 6px;
+  }
+
+  .lang-pill {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .hero-langs-note {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
