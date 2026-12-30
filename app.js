@@ -9,6 +9,7 @@
       mailto_subject: "Demande d'information — Formation Microsoft 365 / Copilot",
       nav_trainings: "Formations",
       nav_formats: "Formats",
+      nav_teamsbin: "TeamsBin",
       nav_about: "À propos",
       nav_contact: "Contact",
       nav_cta: "Prendre contact",
@@ -115,6 +116,7 @@
       mailto_subject: "Vraag over een Microsoft 365- of Copilot-opleiding",
       nav_trainings: "Opleidingen",
       nav_formats: "Formules",
+      nav_teamsbin: "TeamsBin",
       nav_about: "Over Gui",
       nav_contact: "Contact",
       nav_cta: "Contact opnemen",
@@ -221,6 +223,7 @@
       mailto_subject: "Training Inquiry — Microsoft 365 / Copilot",
       nav_trainings: "Trainings",
       nav_formats: "Formats",
+      nav_teamsbin: "TeamsBin",
       nav_about: "About",
       nav_contact: "Contact",
       nav_cta: "Get in touch",
@@ -355,6 +358,10 @@
       if (dict[key]) {
         el.textContent = dict[key];
       }
+    });
+
+    document.querySelectorAll('a[data-i18n="nav_teamsbin"]').forEach((link) => {
+      link.setAttribute("href", `/teamsbin/?lang=${lang}`);
     });
 
     const mailtoHref = `mailto:${EMAIL}?subject=${encodeURIComponent(dict.mailto_subject)}`;
