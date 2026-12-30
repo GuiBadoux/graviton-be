@@ -1,7 +1,7 @@
 (() => {
   const EMAIL = "gb@graviton.be";
   const STORAGE_KEY = "graviton_lang";
-  const SUPPORTED = ["fr", "nl", "en"];
+  const SUPPORTED = ["fr", "nl", "en", "de"];
 
   const TRANSLATIONS = {
     fr: {
@@ -324,6 +324,112 @@
       footer_also: "Also by Gui:",
       footer_flossgrip: "— the refillable floss holder",
     },
+    de: {
+      page_title: "Graviton — Schulungen zu Microsoft 365 & Copilot | Gui Badoux (Brüssel)",
+      mailto_subject: "Schulungsanfrage — Microsoft 365 / Copilot",
+      nav_trainings: "Schulungen",
+      nav_formats: "Formate",
+      nav_teamsbin: "TeamsBin",
+      nav_about: "Über mich",
+      nav_contact: "Kontakt",
+      nav_cta: "Kontakt aufnehmen",
+
+      hero_eyebrow: "Trainer für Microsoft 365 & Copilot · Brüssel",
+      hero_title_line1: "Praxisnahe Schulungen zu Microsoft 365 & Copilot",
+      hero_title_line2: "in 5 Sprachen",
+      hero_subtitle:
+        "Konkrete, maßgeschneiderte Schulungen, die Ihren Teams helfen, Copilot, Teams, SharePoint und die wichtigsten Office-Anwendungen im Alltag optimal zu nutzen — geleitet von Gui Badoux, freiberuflicher Trainer in Brüssel.",
+      hero_langs_note: "Französisch · Niederländisch · Englisch · Deutsch · Portugiesisch",
+      hero_cta_primary: "Ihre Schulung besprechen",
+      hero_cta_secondary: "Themen entdecken",
+
+      card_role: "Freiberuflicher Trainer · Graviton",
+      card_loc_label: "Standort",
+      card_loc_value: "Brüssel, Belgien",
+      card_scope_label: "Durchführung",
+      card_scope_value: "Vor Ort in Belgien & live online in ganz Europa",
+      card_format_label: "Formate",
+      card_format_value: "Maßgeschneiderte Gruppenworkshops & Einzelcoaching",
+      card_contact_label: "Direkte E-Mail",
+
+      trainings_kicker: "Schulungsbereiche",
+      trainings_title: "Praxiskompetenzen, die Ihre Teams sofort einsetzen können",
+      trainings_lead:
+        "Jede Schulung richtet sich nach dem Wissensstand Ihrer Teilnehmenden und orientiert sich an deren tatsächlichen Arbeitsabläufen — klar, praxisnah und ohne unnötigen Fachjargon.",
+
+      t1_title: "Microsoft 365 Copilot & Copilot Chat",
+      t1_desc:
+        "Formulieren Sie wirksame Prompts und entwickeln Sie verlässliche Arbeitsabläufe für den täglichen Einsatz in Word, Excel, PowerPoint, Outlook und Teams.",
+      t1_b1: "Praxisnahes Prompting anhand konkreter beruflicher Aufgaben",
+      t1_b2: "Zusammenfassungen von Teams-Besprechungen und E-Mail-Entwürfe in Outlook",
+      t1_b3: "Unterstützung beim Schreiben, bei der Datenanalyse und beim Erstellen von Folien",
+
+      t2_title: "Zusammenarbeit: Teams, SharePoint & OneDrive",
+      t2_desc:
+        "Bringen Sie Ordnung in die Teamarbeit: Wissen Sie, wohin jede Datei gehört, teilen Sie sicher und vermeiden Sie doppelte Dokumente und überfüllte Postfächer.",
+      t2_b1: "Klare Abgrenzung zwischen OneDrive, Teams und SharePoint",
+      t2_b2: "Sicheres Teilen von Dateien, gemeinsame Bearbeitung und Versionsverlauf",
+      t2_b3: "Grundlegende Regeln für übersichtlich organisierte Arbeitsbereiche",
+
+      t3_title: "Produktivität mit Office: Excel, Outlook, PowerPoint & Word",
+      t3_desc:
+        "Sparen Sie Zeit bei den Anwendungen, die alle täglich nutzen — mit praktischen Tastenkombinationen, strukturierten Dokumenten und einfachen Automatisierungen.",
+      t3_b1: "Excel: Tabellen, Formeln, Analysen und zeitsparende Arbeitsabläufe",
+      t3_b2: "Outlook: Posteingang und Kalender entspannter verwalten",
+      t3_b3: "Word & PowerPoint: strukturierte Dokumente und klare Präsentationen",
+
+      c1_title: "Copilot & generative KI",
+      c1_desc: "Microsoft 365 Copilot und Copilot Chat: Prompting und praktische Anwendung in Word, Excel, PowerPoint, Outlook und Teams.",
+      c2_title: "SharePoint — Benutzer & Websitebesitzer",
+      c2_desc: "Bibliotheken, Listen, Metadaten und Freigaben; Erstellen und Verwalten von Websites als Websitebesitzer.",
+      c3_title: "Teams, OneDrive, Planner, To Do & Loop",
+      c3_desc: "Gemeinsam am richtigen Ort arbeiten: Kanäle, freigegebene Dateien, Teamaufgaben und Loop-Komponenten.",
+      c4_title: "Excel — von den Grundlagen bis zur Automatisierung",
+      c4_desc: "Formeln und Funktionen, PivotTables, Diagramme, Einführung in Power Query, VBA-Makros.",
+      c5_title: "Word, PowerPoint & Outlook",
+      c5_desc: "Lange Dokumente und Änderungsverfolgung, klare Präsentationen, effiziente Verwaltung von E-Mails und Kalender.",
+      c6_title: "Access-Datenbanken",
+      c6_desc: "Access-Tabellen, -Abfragen, -Formulare und -Berichte entwerfen, um Informationen zu strukturieren.",
+
+      formats_kicker: "Formate & Durchführung",
+      formats_title: "Flexibel für Teams in Belgien und ganz Europa",
+      f1_title: "Vor Ort in Belgien",
+      f1_desc:
+        "Präsenzworkshops in Ihren Räumlichkeiten in Brüssel, Flandern und Wallonien — für Teams, die am besten gemeinsam in einem Raum lernen.",
+      f2_title: "Live online in ganz Europa",
+      f2_desc:
+        "Interaktive Onlineschulungen mit Live-Demonstrationen, praktischen Übungen und viel Raum für Fragen aus der Praxis.",
+      f3_title: "Gruppenworkshops oder Einzelcoaching",
+      f3_desc:
+        "Maßgeschneiderte Teamschulungen für einzelne Abteilungen oder gezieltes Einzelcoaching für Führungskräfte, Assistenzkräfte und operative Mitarbeitende.",
+
+      about_kicker: "Ihr Trainer",
+      about_title: "Gui Badoux — pragmatische Schulungen in 5 Sprachen",
+      about_p1:
+        "Von Brüssel aus helfe ich Organisationen und ihren Teams, im Alltag sicher mit Microsoft 365 und Copilot zu arbeiten. Mein Ziel ist nie, jede einzelne Schaltfläche zu erklären, sondern Gewohnheiten zu vermitteln, die Ihnen schon am nächsten Morgen Zeit sparen.",
+      about_p2:
+        "Da ich in fünf Sprachen schule, lassen sich einheitliche Programme für belgische und internationale Organisationen leicht umsetzen — jeweils in der Arbeitssprache, in der sich die Gruppe am wohlsten fühlt.",
+
+      langs_panel_title: "5 Schulungssprachen",
+      lang_fr: "Französisch",
+      lang_nl: "Niederländisch",
+      lang_en: "Englisch",
+      lang_de: "Deutsch",
+      lang_pt: "Portugiesisch",
+      langs_panel_note:
+        "Dieselbe praxisorientierte Methodik für lokale, zweisprachige und internationale Teams.",
+
+      contact_kicker: "Kontakt",
+      contact_title: "Planen Sie eine Schulung zu Microsoft 365 oder Copilot?",
+      contact_subtitle:
+        "Schreiben Sie mir kurz, welche Anwendungen Sie nutzen, wie groß Ihr Team ist und welche Sprache Sie bevorzugen — ich antworte Ihnen direkt.",
+      contact_copy: "E-Mail-Adresse kopieren",
+      contact_copied: "E-Mail-Adresse kopiert!",
+
+      footer_loc: "Brüssel, Belgien · Schulungen zu Microsoft 365 & Copilot",
+      footer_also: "Ebenfalls von Gui:",
+      footer_flossgrip: "— der nachfüllbare Zahnseidenhalter",
+    },
   };
 
   let currentLang = "fr";
@@ -342,6 +448,7 @@
     const navLang = (navigator.language || "").toLowerCase();
     if (navLang.startsWith("nl")) return "nl";
     if (navLang.startsWith("en")) return "en";
+    if (navLang.startsWith("de")) return "de";
     return "fr";
   }
 
