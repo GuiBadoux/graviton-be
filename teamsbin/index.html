@@ -76,6 +76,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #38bdf8;outline-offset:3p
 <script>
 const C={"fr": {"back": "Retour à graviton.be", "product": "Graviton TeamsBin", "privacy": "Politique de confidentialité", "terms": "Conditions de licence"}, "nl": {"back": "Terug naar graviton.be", "product": "Graviton TeamsBin", "privacy": "Privacybeleid", "terms": "Licentievoorwaarden"}, "en": {"back": "Back to graviton.be", "product": "Graviton TeamsBin", "privacy": "Privacy policy", "terms": "Licence terms"}, "de": {"back": "Zurück zu graviton.be", "product": "Graviton TeamsBin", "privacy": "Datenschutzerklärung", "terms": "Lizenzbedingungen"}};
 function syncLinks(lang){
+ document.querySelectorAll('[data-label="back"]').forEach(a=>a.setAttribute('href','https://graviton.be/?lang='+lang));
  document.querySelectorAll('[data-label]').forEach(a=>a.textContent=C[lang][a.dataset.label]);
  document.querySelectorAll('[data-page]').forEach(a=>a.setAttribute('href',a.dataset.page+'?lang='+lang));
 }
