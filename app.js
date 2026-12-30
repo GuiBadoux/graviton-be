@@ -19,7 +19,7 @@
       hero_title_line2: "en 5 langues",
       hero_subtitle:
         "Des sessions concrètes et sur mesure pour aider vos équipes à tirer le meilleur de Copilot, Teams, SharePoint et des outils Office au quotidien — animées par Gui Badoux, formateur indépendant à Bruxelles.",
-      hero_langs_note: "Français · Néerlandais · Anglais · Allemand · Portugais",
+      hero_langs_note: "Formations données en français, néerlandais, anglais, allemand et portugais",
       hero_cta_primary: "Discuter de votre formation",
       hero_cta_secondary: "Voir les domaines",
 
@@ -126,7 +126,7 @@
       hero_title_line2: "in 5 talen",
       hero_subtitle:
         "Concrete opleidingen op maat om uw team vlotter te laten werken met Copilot, Teams, SharePoint en de Office-toepassingen — gegeven door Gui Badoux, zelfstandig trainer in Brussel.",
-      hero_langs_note: "Frans · Nederlands · Engels · Duits · Portugees",
+      hero_langs_note: "Opleidingen in het Frans, Nederlands, Engels, Duits en Portugees",
       hero_cta_primary: "Bespreek uw opleiding",
       hero_cta_secondary: "Bekijk de thema’s",
 
@@ -233,7 +233,7 @@
       hero_title_line2: "in 5 languages",
       hero_subtitle:
         "Practical, tailored sessions that help teams get real value from Copilot, Teams, SharePoint, and core Office apps every day — led by Gui Badoux, independent trainer in Brussels.",
-      hero_langs_note: "French · Dutch · English · German · Portuguese",
+      hero_langs_note: "Training delivered in French, Dutch, English, German and Portuguese",
       hero_cta_primary: "Discuss your training",
       hero_cta_secondary: "Explore topics",
 
@@ -339,7 +339,7 @@
       hero_title_line2: "in 5 Sprachen",
       hero_subtitle:
         "Konkrete, maßgeschneiderte Schulungen, die Ihren Teams helfen, Copilot, Teams, SharePoint und die wichtigsten Office-Anwendungen im Alltag optimal zu nutzen — geleitet von Gui Badoux, freiberuflicher Trainer in Brüssel.",
-      hero_langs_note: "Französisch · Niederländisch · Englisch · Deutsch · Portugiesisch",
+      hero_langs_note: "Schulungen auf Französisch, Niederländisch, Englisch, Deutsch und Portugiesisch",
       hero_cta_primary: "Ihre Schulung besprechen",
       hero_cta_secondary: "Themen entdecken",
 
@@ -445,7 +445,7 @@
       hero_title_line2: "em 5 idiomas",
       hero_subtitle:
         "Sessões práticas e personalizadas que ajudam as equipes a aproveitar o Copilot, o Teams, o SharePoint e os principais aplicativos do Office no dia a dia — conduzidas por Gui Badoux, instrutor independente em Bruxelas.",
-      hero_langs_note: "Francês · Holandês · Inglês · Alemão · Português",
+      hero_langs_note: "Treinamentos em francês, holandês, inglês, alemão e português",
       hero_cta_primary: "Converse sobre seu treinamento",
       hero_cta_secondary: "Conheça os temas",
 
