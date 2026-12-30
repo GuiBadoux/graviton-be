@@ -838,7 +838,22 @@ a:focus-visible {
 
 /* Responsive */
 @media (max-width: 960px) {
+  .header-inner {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+
   .main-nav {
+    order: 3;
+    width: 100%;
+    gap: 20px;
+    padding: 0 0 12px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+
+  .main-nav::-webkit-scrollbar {
     display: none;
   }
 
